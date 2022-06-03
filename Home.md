@@ -1,8 +1,17 @@
-Welcome to the MIDIKit wiki!
-
 ## Documentation
 
-See the [Docs](https://github.com/orchetect/MIDIKit/tree/main/Docs) folder for a Getting Started guide. Additional documentation will be added in future as time allows.
+Documentation is a work-in-progress and more will be added in future as time allows.
+
+- [Docs](../../blob/main/Docs)
+  - [Getting Started Guide](../../blob/main/Docs/MIDIKit-GettingStarted.md)
+  - Events
+    - [Event Filters](../../blob/main/Docs/Events/Event%20Filters.md)
+
+## Examples
+
+- [Examples](../../blob/main/Examples)
+  - [MIDIEventLogger](../../blob/main/Examples/MIDIEventLogger): Send and receive events
+  - [MIDISystemInfo](../../blob/main/Examples/MIDISystemInfo): Poll the system for MIDI device and port information
 
 Additional examples:
 
