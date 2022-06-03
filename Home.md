@@ -2,16 +2,16 @@
 
 Documentation is a work-in-progress and more will be added in future as time allows.
 
-- [Docs](../../blob/main/Docs)
-  - [Getting Started Guide](../../blob/main/Docs/MIDIKit-GettingStarted.md)
+- [Docs](../blob/main/Docs)
+  - [Getting Started Guide](../blob/main/Docs/MIDIKit-GettingStarted.md)
   - Events
-    - [Event Filters](../../blob/main/Docs/Events/Event%20Filters.md)
+    - [Event Filters](../blob/main/Docs/Events/Event%20Filters.md)
 
 ## Examples
 
 - [Examples](../../blob/main/Examples)
-  - [MIDIEventLogger](../../blob/main/Examples/MIDIEventLogger): Send and receive events
-  - [MIDISystemInfo](../../blob/main/Examples/MIDISystemInfo): Poll the system for MIDI device and port information
+  - [MIDIEventLogger](../blob/main/Examples/MIDIEventLogger): Send and receive events
+  - [MIDISystemInfo](../blob/main/Examples/MIDISystemInfo): Poll the system for MIDI device and port information
 
 Additional examples:
 
