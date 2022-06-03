@@ -2,10 +2,8 @@
 
 Documentation is a work-in-progress and more will be added in future as time allows.
 
-- [Docs](../blob/main/Docs/)
-  - [Getting Started Guide](../blob/main/Docs/MIDIKit-GettingStarted.md)
-  - [Events](../blob/main/Docs/Events/)
-    - [Event Filters](../blob/main/Docs/Events/Event%20Filters.md)
+- [Getting Started](Getting-Started)
+- [Event Filters](Event-Filters)
 
 ## Examples
 
