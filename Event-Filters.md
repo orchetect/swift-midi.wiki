@@ -1,6 +1,4 @@
-# MIDIKit Event Filters
-
-### Table of Contents
+## Table of Contents
 
 - [Channel Voice](#Channel-Voice)
 - [System Common](#System-Common)
@@ -8,7 +6,7 @@
 - [System Real Time](#System-Real-Time)
 - [UMP Group](#UMP-Group)
 
-### Summary
+## Summary
 
 Filters are available as category methods on `[MIDI.Event]`.
 
