@@ -17,4 +17,5 @@ Additional examples:
 
 ## Troubleshooting
 
-- React Native: [See this thread](https://github.com/orchetect/MIDIKit/issues/91) if you are having build errors.
+- **Error -50**: This usually happens while trying to interact with the Manager before it's been started.
+- **React Native**: [See this thread](https://github.com/orchetect/MIDIKit/issues/91) if you are having build errors.
