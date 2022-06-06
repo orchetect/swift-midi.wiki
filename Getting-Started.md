@@ -154,6 +154,8 @@ A managed Input Connection receives events from one or more system outputs.
 
 The connection will be reformed automatically if the target endpoint(s) disappear and reappear in the system. Which means you may even create the managed connection and supply target endpoint(s) if those endpoint(s) do not currently appear in the system, as they will be connected as soon as they appear.
 
+Target endpoint(s) can be supplied upon managed connection creation, or added later.
+
 ```swift
 try midiManager.addInputConnection(
     toOutputs: [],
@@ -203,6 +205,8 @@ For simple and powerful event filtering API, see [Event Filters](Events/Event%20
 A managed Output Connection sends events to one or more system inputs.
 
 The connection will be reformed automatically if the target endpoint(s) disappear and reappear in the system. Which means you may even create the managed connection and supply target endpoint(s) if those endpoint(s) do not currently appear in the system, as they will be connected as soon as they appear.
+
+Target endpoint(s) can be supplied upon managed connection creation, or added later.
 
 ```swift
 try midiManager.addOutputConnection(
