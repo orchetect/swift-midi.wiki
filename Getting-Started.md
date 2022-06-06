@@ -142,9 +142,11 @@ try output?.send(event: .cc(11, value: .midi1(64), channel: 0x2))
 
 > 💡 You may create the connection without any target port(s) and add/remove them later by calling `.add(:)` or `.remove(:)` on the connection, or supply the target(s) at the time of creation.
 
-### Input Connection
+### Managed Input Connection
 
-An Input Connection receives events from one or more system outputs.
+A managed Input Connection receives events from one or more system outputs.
+
+The connection will be reformed automatically if the target endpoint(s) disappear and reappear in the system. Which means you may even create the managed connection and supply target endpoint(s) if those endpoint(s) do not currently appear in the system, as they will be connected as soon as they appear.
 
 ```swift
 try midiManager.addInputConnection(
@@ -190,9 +192,11 @@ conn?.remove(outputs: [.uniqueID(uID)])
 
 For simple and powerful event filtering API, see [Event Filters](Events/Event%20Filters.md).
 
-### Output Connection
+### Managed Output Connection
 
-An Output Connection sends events to one or more system inputs.
+A managed Output Connection sends events to one or more system inputs.
+
+The connection will be reformed automatically if the target endpoint(s) disappear and reappear in the system. Which means you may even create the managed connection and supply target endpoint(s) if those endpoint(s) do not currently appear in the system, as they will be connected as soon as they appear.
 
 ```swift
 try midiManager.addOutputConnection(
@@ -223,7 +227,7 @@ conn?.add(inputs: [.uniqueID(uID)])
 conn?.remove(inputs: [.uniqueID(uID)])
 ```
 
-## Remove a Virtual Port or Connection
+## Remove a Virtual Port or Managed Connection
 
 To remove an individual virtual port or connection owned by the `Manager` and dispose of it in the system, call the relevant remove method:
 
