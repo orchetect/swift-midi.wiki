@@ -160,7 +160,7 @@ try midiManager.addInputConnection(
 )
 ```
 
-As a convenience, MIDIKit offers a way to automatically subscribe to receiving events from all MIDI outputs in the system by initially adding all `.current()` system endpoints, and setting a filter on the initializer.
+As a convenience, MIDIKit offers a way to automatically subscribe to receiving events from all MIDI outputs in the system by setting the `.allEndpoints` mode and filtering out `.owned()` endpoints owned by the `Manager`.
 
 ```swift
 try midiManager.addInputConnection(
