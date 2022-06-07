@@ -8,8 +8,13 @@ Documentation is a work-in-progress and more will be added in future as time all
 ## Examples
 
 - [Examples](../blob/main/Examples/)
-  - [MIDIEventLogger](../blob/main/Examples/MIDIEventLogger/): Send and receive events
-  - [MIDISystemInfo](../blob/main/Examples/MIDISystemInfo/): Poll the system for MIDI device and port information
+  - [iOS UIKit](../blob/main/Examples/iOS%20UIKit)
+  - [iOS SwiftUI](../blob/main/Examples/iOS%20SwiftUI)
+  - [macOS AppKit](../blob/main/Examples/macOS%20AppKit)
+  - [macOS SwiftUI](../blob/main/Examples/macOS%20SwiftUI)
+  - [Advanced](../blob/main/Examples/Advanced/)
+    - [MIDIEventLogger](../blob/main/Examples/Advanced/MIDIEventLogger/): Send and receive events
+    - [MIDISystemInfo](../blob/main/Examples/Advanced/MIDISystemInfo/): Poll the system for MIDI device and port information
 
 Additional examples:
 
