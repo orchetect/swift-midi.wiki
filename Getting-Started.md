@@ -32,13 +32,11 @@ let midiManager = MIDI.IO.Manager(
 
 ## Start the Manager
 
-> ⚠️ Once the manager instance is created, you must call `start()` before you can create and connections or ports.
+> ⚠️ Once the manager instance is created, you must call `start()` before you can create and connections or ports. Subsequent calls to start() have no effect after it is first successfully called.
 
-> ⚠️ Typically you should only start the manager once, usually at app launch or when MIDI services are first required in your application. The Manager will dispose of itself and all of its ports and connections upon deinit, so calling `stop()` isn't necessary on app quit. These functions are provided for convenience and edge case use.
+> ⚠️ Typically you should only start the manager once, usually at app launch or when MIDI services are first required in your application. The Manager will dispose of itself and all of its ports and connections upon deinit.
 
 > ⚠️ DO NOT destroy and create new Managers during the lifecycle of your application.
-
-> ⚠️ AVOID calling `stop()` and `start()` frequently. This is unnecessary and a sign that the library is being misused. There will typically be a better solution to your scenario.
 
 ```swift
 do {
