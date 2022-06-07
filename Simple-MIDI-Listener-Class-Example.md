@@ -8,7 +8,7 @@ public class MIDIModule {
     private let midiManager = MIDI.IO.Manager(
         clientName: "MIDIEventLogger",
         model: "LoggerApp",
-        manufacturer: "elmcapp")
+        manufacturer: "MyCompany")
     
     public init() {
         do {
