@@ -1,12 +1,12 @@
 Managed connections are smart MIDI connections owned and maintained by the MIDI `Manager`. They form connections to one or more endpoints and automatically reconnect if the target endpoints disappear and reappear in the system.
 
 > 💡 In MIDIKit, a connection added to the `Manager` instance need only be added once in order to form and maintain a unidirectional connection to one or more MIDI ports in the system.
->
+
 > As a managed connection, once added to the `Manager` it will automatically handle re-connecting to the target(s) for the lifecycle of the managed connection.
->
+
 > If the target(s) are not present in the system at the time of creating the managed connection, the `Manager` will automatically subscribe to the target(s) if they appear. And if the target(s) disappear at any time, they will likewise be automatically re-subscribed once they appear again.
 
-> 💡 You may create the connection without any target port(s) and add/remove them later by calling `.add(:)` or `.remove(:)` on the connection, or supply the target(s) at the time of creation.
+> 💡 You may supply the target(s) at the time of creation, or create the connection without any target port(s) and add/remove them later by calling `.add(:)` or `.remove(:)` on the connection.
 
 ## Managed Input Connection
 
@@ -47,16 +47,16 @@ Add or remove target(s) from the connection at any time:
 ```swift
 let conn = midiManager.managedInputConnections["InputConnection1"]
 
-// add/remove endpoints from the system
+// add/remove endpoints
 conn?.add(outputs: [endpoint])
 conn?.remove(outputs: [endpoint])
 
-// add/remove based on criteria such as unique ID
+// add/remove endpoints based on criteria such as unique ID
 conn?.add(outputs: [.uniqueID(uID)])
 conn?.remove(outputs: [.uniqueID(uID)])
 ```
 
-For simple and powerful event filtering API, see [Event Filters](Events/Event%20Filters.md).
+For simple and powerful event filtering API, see [Event Filters](Event-Filters).
 
 ## Managed Output Connection
 
@@ -86,37 +86,11 @@ Add or remove target(s) from the connection at any time:
 ```swift
 let conn = midiManager.managedOutputConnections["OutputConnection1"]
 
-// add/remove endpoints from the system
+// add/remove endpoints
 conn?.add(inputs: [endpoint])
 conn?.remove(inputs: [endpoint])
 
-// add/remove based on criteria such as unique ID
+// add/remove endpoints based on criteria such as unique ID
 conn?.add(inputs: [.uniqueID(uID)])
 conn?.remove(inputs: [.uniqueID(uID)])
-```
-
-## Remove a Virtual Port or Managed Connection
-
-To remove an individual virtual port or connection owned by the `Manager` and dispose of it in the system, call the relevant remove method:
-
-```swift
-midiManager.remove(.input, .withTag("VirtualInputTagHere"))
-midiManager.remove(.output, .withTag("VirtualOutputTagHere"))
-midiManager.remove(.inputConnection, .withTag("InConnTagHere"))
-midiManager.remove(.outputConnection, .withTag("OutConnTagHere"))
-```
-
-Additionally, you can remove all of a certain type:
-
-```swift
-midiManager.remove(.input, .all)
-midiManager.remove(.output, .all)
-midiManager.remove(.inputConnection, .all)
-midiManager.remove(.outputConnection, .all)
-```
-
-Or remove all ports and connections that are owned by the `Manager` at once:
-
-```swift
-midiManager.removeAll()
 ```
