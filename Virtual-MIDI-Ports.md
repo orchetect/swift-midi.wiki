@@ -50,8 +50,6 @@ private func receivedMIDIEvent(_ event: MIDI.Event) {
 }
 ```
 
-### Filter Events
-
 For simple and powerful event filtering API, see [Event Filters](Events/Event%20Filters.md).
 
 ## Virtual Output
