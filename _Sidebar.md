@@ -3,7 +3,7 @@
 - [Getting Started](Getting-Started)
 
 Port Setup
-- [Virtual MIDI Ports](Virtual-MIDIPorts)
+- [Virtual MIDI Ports](Virtual-MIDI-Ports)
 - [Managed Connections](Managed-Connections)
 
 MIDI Events
