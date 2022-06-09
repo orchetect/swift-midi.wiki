@@ -73,3 +73,5 @@ From here, you have laid the necessary groundwork to set up ports and connection
 
 - Create [Virtual MIDI Ports](Virtual-MIDI-Ports)
 - Create [Managed Connections](Managed-Connections)
+- Learn about powerful [Event Filters](Event-Filters)
+- Explore the [Example](../blob/main/Examples/) projects
