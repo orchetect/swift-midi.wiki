@@ -1,5 +1,3 @@
-# Virtual MIDI Ports
-
 Virtual MIDI ports (endpoints) can be created in order to allow the user to send your app MIDI events or receive events that your app sends. These will appear in the system to other software as MIDI ports, similar to physical MIDI ports.
 
 ## Requirements
