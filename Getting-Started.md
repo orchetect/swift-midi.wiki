@@ -1,1 +1,1 @@
-This page has moved to the Wiki [Home](Home.md) page.
+This page has moved to the Wiki [Home](Home) page.

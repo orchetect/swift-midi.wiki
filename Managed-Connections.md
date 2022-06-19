@@ -56,7 +56,7 @@ conn?.add(outputs: [.uniqueID(uID)])
 conn?.remove(outputs: [.uniqueID(uID)])
 ```
 
-For simple and powerful event filtering API, see [Event Filters](Event-Filters.md).
+For simple and powerful event filtering API, see [Event Filters](Event-Filters).
 
 ## Managed Output Connections
 

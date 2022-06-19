@@ -54,7 +54,7 @@ private func receivedMIDIEvent(_ event: MIDI.Event) {
 
 For `uniqueID` It is best to use `.userDefaultsManaged` which automatically manages the endpoint's Core MIDI identity and restores it each time the same virtual endpoint is created, which other applications rely on to uniquely identify your endpoint so that they can reconnect to it in future.
 
-For simple and powerful event filtering API, see [Event Filters](Event-Filters.md).
+For simple and powerful event filtering API, see [Event Filters](Event-Filters).
 
 ## Virtual Outputs
 

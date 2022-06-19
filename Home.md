@@ -12,21 +12,21 @@ import MIDIKit
 
 ## 2. Set up the Manager
 
-Follow [these steps](Setting-up-the-Manager.md) to create an instance of the MIDI Manager and start it.
+Follow [these steps](Setting-up-the-Manager) to create an instance of the MIDI Manager and start it.
 
 ## 3. Set up Network MIDI and Bluetooth if Needed
 
-- [Enable Network MIDI Sessions](Enable-Network-MIDI-Sessions.md) on macOS or iOS
-- Add [Bluetooth MIDI](Bluetooth-MIDI.md) connectivity to your iOS app
+- [Enable Network MIDI Sessions](Enable-Network-MIDI-Sessions) on macOS or iOS
+- Add [Bluetooth MIDI](Bluetooth-MIDI) connectivity to your iOS app
 
 ## 4. Next Steps
 
 From here, you have laid the necessary groundwork to set up ports and connections.
 
-- Create [Virtual MIDI Ports](Virtual-MIDI-Ports.md)
-- Create [Managed Connections](Managed-Connections.md) to one or more MIDI ports in the system
-- [Remove](Remove-a-Virtual-Port-or-Connection.md) a Virtual Port or Managed Connection that you created
-- Learn about powerful [Event Filters](Event-Filters.md)
+- Create [Virtual MIDI Ports](Virtual-MIDI-Ports)
+- Create [Managed Connections](Managed-Connections) to one or more MIDI ports in the system
+- [Remove](Remove-a-Virtual-Port-or-Connection) a Virtual Port or Managed Connection that you created
+- Learn about powerful [Event Filters](Event-Filters)
 - Explore the [Example](../blob/main/Examples/) projects
   - Creating virtual ports and managed connections
   - Creating MIDI endpoint selection menus & controls and persisting user selections
