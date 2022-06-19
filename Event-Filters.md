@@ -4,7 +4,7 @@
 - [System Common](#System-Common)
 - [System Exclusive](#System-Exclusive)
 - [System Real Time](#System-Real-Time)
-- [UMP Group](#UMP-Group)
+- [UMP Group](#UMP-Group) (MIDI 2.0 Only)
 
 ## Summary
 

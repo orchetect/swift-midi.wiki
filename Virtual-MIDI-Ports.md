@@ -1,19 +1,21 @@
 Virtual MIDI ports (endpoints) can be created in order to allow the user to send your app MIDI events or receive events that your app sends. These will appear in the system to other software as MIDI ports, similar to physical MIDI ports.
 
-## Requirements
+## iOS App Target Entitlements
 
-If the application is sandboxed, ensure the following entitlements are added to iOS and Catalyst build target:
+If the application targets iOS or Mac Catalyst, ensure the following entitlements are added to the build target.
 
-- Background Modes
-  - [x] Audio, AirPlay, and Picture in Picture
+- Even though Bluetooth MIDI largely operates via Core MIDI, you still need to give your app appropriate entitlements.
+- Add the **Background Modes** entitlement and enable the **Audio, AirPlay and Picture in Picture** mode.
 
-## Virtual Input
+![Background Modes](/Users/stef/Dropbox/coding/MIDIKit/Examples/iOS UIKit/BluetoothMIDI/Images/background-modes-audio.png)
+
+## Virtual Inputs
 
 A virtual input port is created and owned by the `Manager` and will be disposed from the system either when you call `.remove(.output, .withTag())` on the `Manager` or when the `Manager` de-inits.
 
 MIDI events are received on the `receiveHandler:` block on a background thread. If the code in this block may result in UI updates, ensure that you encapsulate it inside a `DispatchQueue.main.async { }` block.
 
-> 💡 By forwarding received events to a handler method (ie: `receivedMIDIEvent(_:)` in this example), you can reuse the same handler method if there are multiple ports or connections that should be funneled to the same receive block. For simple event handling, it can be handled entirely within the `receiveHandler:` closure.
+> 💡 By forwarding received events to a handler method (ie: `receivedMIDIEvent(_:)` in this example), you can reuse the same handler method if you plan to use multiple ports or connections that you need to funnel to the same receive block. However for simple event handling, it could be handled entirely within the `receiveHandler:` closure.
 
 ```swift
 let inputTag = "Virtual_MIDI_In"
@@ -50,9 +52,11 @@ private func receivedMIDIEvent(_ event: MIDI.Event) {
 }
 ```
 
-For simple and powerful event filtering API, see [Event Filters](Events/Event%20Filters.md).
+For `uniqueID` It is best to use `.userDefaultsManaged` which automatically manages the endpoint's Core MIDI identity and restores it each time the same virtual endpoint is created, which other applications rely on to uniquely identify your endpoint so that they can reconnect to it in future.
 
-## Virtual Output
+For simple and powerful event filtering API, see [Event Filters](Event-Filters.md).
+
+## Virtual Outputs
 
 A virtual output port is created and owned by the `Manager` and will be disposed from the system either when you call `.remove(.output, .withTag())` on the `Manager` or when the `Manager` de-inits.
 
@@ -65,6 +69,8 @@ try midiManager.addOutput(
     uniqueID: .userDefaultsManaged(key: outputTag)
 )
 ```
+
+For `uniqueID` It is best to use `.userDefaultsManaged` which automatically manages the endpoint's Core MIDI identity and restores it each time the same virtual endpoint is created, which other applications rely on to uniquely identify your endpoint so that they can reconnect to it in future.
 
 To send events, call the `.send(event:)` method on the `managedOutputs` dictionary in the `Manager` instance.
 

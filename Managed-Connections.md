@@ -8,7 +8,7 @@ Managed connections are smart MIDI connections owned and maintained by the MIDI 
 
 > 💡 You may supply the target(s) at the time of creation, or create the connection without any target port(s) and add/remove them later by calling `.add(:)` or `.remove(:)` on the connection.
 
-## Managed Input Connection
+## Managed Input Connections
 
 A managed Input Connection receives events from one or more system outputs.
 
@@ -56,9 +56,9 @@ conn?.add(outputs: [.uniqueID(uID)])
 conn?.remove(outputs: [.uniqueID(uID)])
 ```
 
-For simple and powerful event filtering API, see [Event Filters](Event-Filters).
+For simple and powerful event filtering API, see [Event Filters](Event-Filters.md).
 
-## Managed Output Connection
+## Managed Output Connections
 
 A managed Output Connection sends events to one or more system inputs.
 
