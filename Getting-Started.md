@@ -54,11 +54,9 @@ To allow Network MIDI connections via Apple's built-in network MIDI feature, ena
 MIDI.IO.setNetworkSession(policy: .anyone)
 ```
 
-If the application is sandboxed, ensure the following entitlements are added to your build target:
+If the application is sandboxed, ensure the Incoming and Outgoing Connections entitlements are added to your build target:
 
-- App Sandbox
-  - [x] Incoming Connections (Server)
-  - [x] Outgoing Connections (Client)
+![App Sandbox Network Entitlements](Getting-Started/sandbox-network.png)
 
 ## Remove a Virtual Port or Managed Connection
 
