@@ -19,7 +19,13 @@ Follow [these steps](Setting-up-the-Manager) to create an instance of the MIDI M
 - [Enable Network MIDI Sessions](Enable-Network-MIDI-Sessions) on macOS or iOS
 - Add [Bluetooth MIDI](Bluetooth-MIDI) connectivity to your iOS app
 
-## 4. Next Steps
+## 4. Learn how MIDIKit Value Types Work
+
+MIDIKit was built to use smart hybrid MIDI event value types, simplifying the learning curve to adopting MIDI 2.0 and allowing for a form of value type-erasure. This results in the ability to use MIDI 1.0 values, MIDI 2.0 values, unit intervals or any combination of those - seamlessly regardless whether your platform supports MIDI 1.0 or MIDI 2.0.
+
+Learn how MIDIKit's event [value types](Value-Types) work.
+
+## 5. Next Steps
 
 From here, you have laid the necessary groundwork to set up ports and connections.
 
