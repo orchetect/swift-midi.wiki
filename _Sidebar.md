@@ -1,12 +1,24 @@
-[Home](Home)
+[Home](Home) (Getting Started)
 
-- [Getting Started](Getting-Started)
+- [Manager Setup](Setting-up-the-Manager)
 
-Port Setup
-- [Virtual MIDI Ports](Virtual-MIDI-Ports)
-- [Managed Connections](Managed-Connections)
+- [Network MIDI](Enable-Network-MIDI-Sessions) and [Bluetooth MIDI](Bluetooth-MIDI)
 
-MIDI Events
-- [Event Filters](Event-Filters)
+- Ports and Connections
+
+  - [Virtual MIDI Ports](Virtual-MIDI-Ports)
+
+  - [Managed Connections](Managed-Connections)
+  - [Remove ports and connections](Remove-a-Virtual-Port-or-Connection)
+
+
+- MIDI Events
+  - [Parsing Received Events](../blob/main/Examples/)
+  - [Event Filters](Event-Filters)
+
+
+[Documentation](Home#Documentation)
 
 [Examples](../blob/main/Examples/)
+
+[Troubleshooting](Home#Troubleshotting)
