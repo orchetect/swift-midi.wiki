@@ -10,6 +10,12 @@ Add MIDIKit to your project, and import it.
 import MIDIKit
 ```
 
+MIDIKit uses the global base namespace `MIDI`. All objects and types are nested within.
+
+```swift
+
+```
+
 ## 2. Set up the Manager
 
 Follow [these steps](Setting-up-the-Manager) to create an instance of the MIDI Manager and start it.
@@ -38,6 +44,13 @@ From here, you have laid the necessary groundwork to set up ports and connection
   - Creating MIDI endpoint selection menus & controls and persisting user selections
   - Parsing and filtering received MIDI events
   - Setting up Bluetooth MIDI on iOS
+
+## 6. Additional Features
+
+MIDIKit contains additional abstractions.
+
+- `MIDI.Note`: Struct representing a MIDI note with constructors and getters for note number, note name ("ie: A#-1"), and frequency in Hz and other metadata. Useful for generating UI labels with note names or calculating frequency for synthesis.
+- `MIDI.EventFilter`: Class allowing the configuration of zero or more MIDI event filters in series, capable of applying the filters to arrays of MIDI events.
 
 ## Documentation
 
