@@ -13,7 +13,17 @@ import MIDIKit
 MIDIKit uses the global base namespace `MIDI`. All objects and types are nested within.
 
 ```swift
+MIDI // Base namespace, containing common types
+MIDI.IO // I/O related
+MIDI.Event // MIDI events related
+```
 
+Optional MIDIKit [extensions](https://github.com/orchetect/MIDIKit#midikit-extensions) extend this namespace with their own if you decide to import them. Some examples:
+
+```swift
+MIDI.File // from MIDIKitSMF, Standard MIDI File related
+MIDI.MTC // from MIDIKitSync, MIDI Timecode related
+MIDI.HUI // from MIDIKitControlSurfaces, HUI protocol related
 ```
 
 ## 2. Set up the Manager
