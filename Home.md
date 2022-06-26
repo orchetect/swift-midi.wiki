@@ -60,15 +60,15 @@ From here, you have laid the necessary groundwork to set up ports and connection
 MIDIKit contains additional abstractions.
 
 - `MIDI.Note`: Struct representing a MIDI note with constructors and getters for note number, note name ("ie: A#-1"), and frequency in Hz and other metadata. Useful for generating UI labels with note names or calculating frequency for synthesis.
-- `MIDI.EventFilter`: Class allowing the configuration of zero or more MIDI event filters in series, capable of applying the filters to arrays of MIDI events.
+- `MIDI.Event.SeriesFilter`: Class allowing the configuration of zero or more MIDI event filters in series, capable of applying the filters to arrays of MIDI events.
 
 ## Documentation
 
-MIDKit includes extensive inline documentation. All structs, enums, types, methods and properties have help available.
+MIDIKit includes extensive inline documentation. All structs, enums, types, methods and properties have help available.
 
-Try <kbd>Option</kbd>+clicking on any in the Xcode code editor as you progress, and exploring autocomplete to discover methods and properties.
+Try <kbd>Option</kbd>-clicking on any in the Xcode code editor as you progress, and exploring autocomplete to discover methods and properties.
 
-Additionally, see the [Example](../blob/main/Examples/) projects for demonstration of best practises in using MIDKit.
+Additionally, see the [Example](../blob/main/Examples/) projects for demonstration of best practises in using MIDIKit.
 
 ## Troubleshooting
 
