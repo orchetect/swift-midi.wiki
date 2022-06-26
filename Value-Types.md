@@ -52,9 +52,9 @@ Any of these values can be converted to any of the other value types, and MIDIKi
 func receivedMIDI(event: MIDI.Event) {
     switch event {
         case .noteOn(payload):
-            print(payload.value.midi1Value) // "64"
-            print(payload.value.midi2Value) // "32768"
-            print(payload.value.unitIntervalValue) // "0.5"
+            print(payload.velocity.midi1Value) // "64"
+            print(payload.velocity.midi2Value) // "32768"
+            print(payload.velocity.unitIntervalValue) // "0.5"
         default: break
     }
 }
@@ -66,7 +66,7 @@ Consider these examples where MIDIKit helps you transparently:
 
 - even though as a MIDI 1.0 value 64 is considered the midpoint, MIDIKit understands that:
   - as a unit interval it smartly equates to 0.5, and not 0.5039370079 (naïvely 64/127)
-  - as a MIDI 2.0 value it smartly equates to 32768, and not 33026 (naïvely (64/127) × 0xFFFF) rounding up)
+  - as a MIDI 2.0 value it smartly equates to 32768, and not 33026 (naïvely (64/127) × 0xFFFF rounding up)
 
 The inverse is also true when converting from a unit interval to a MIDI 1.0 or MIDI 2.0 value or anything in between.
 
