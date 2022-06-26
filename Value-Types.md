@@ -60,7 +60,7 @@ func receivedMIDI(event: MIDI.Event) {
 }
 ```
 
-Internal scaling takes this into effect for every value type. Values from 0 up to the midpoint and calculated differently than values from the midpoint to the max.
+Internal scaling takes this into effect for every value type. Values between min and the midpoint are calculated differently than values between the midpoint and the max.
 
 Consider these examples where MIDIKit helps you transparently:
 
