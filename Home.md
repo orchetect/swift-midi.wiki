@@ -1,3 +1,7 @@
+![MIDIKit](General/midikit-banner.png)
+
+# MIDIKit Wiki
+
 This is a basic guide intended to give the most essential information on getting set up and running with MIDIKit.
 
 There are many more features and aspects to the library that can be discovered through additional documentation and example projects.
